@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.0)
+project ("MyLinuxProject")
+aux_source_directory(${PROJECT_SOURCE_DIR} SRC)
+set(CMAKE_CXX_STANDARD 11)
+add_executable (out ${SRC}) 

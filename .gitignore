@@ -1,0 +1,19 @@
+# 忽略 Visual Studio 的临时文件
+.vs/
+.vscode/
+
+# 忽略编译输出文件夹
+out/
+build/
+bin/
+
+# 忽略生成的具体文件类型
+*.exe
+*.dll
+*.obj
+*.pdb
+*.ilk
+*.user
+
+# 忽略 CMake 产生的临时文件
+CMakeSettings.json
